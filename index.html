@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Perkelee_ · prkl.link</title>
+<meta name="description" content="Perkelee_ — стримы на Twitch. Все ссылки в одном месте: Twitch, Telegram, YouTube, донаты.">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://prkl.link/">
+<meta property="og:title" content="Perkelee_ · prkl.link">
+<meta property="og:description" content="Стримы, чат и все ссылки в одном месте.">
+<meta property="og:image" content="https://prkl.link/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="crt">
+<main class="screen" id="screen">
+
+  <header class="bar">
+    <span>PRKL OS v2.6 · tty1 · prkl.link</span>
+    <span id="clock" aria-hidden="true"></span>
+  </header>
+
+  <canvas class="scope" id="scope" aria-hidden="true"></canvas>
+
+  <section class="block">
+    <p class="cmd"><span class="ps">prkl@link:~$</span> <span class="in">whoami</span></p>
+    <div class="out who">
+      <img class="logo" src="img/logo.png" alt="" width="82" height="120">
+      <div>
+        <!-- ======== ИМЯ И ОПИСАНИЕ ======== -->
+        <h1 class="name">Perkelee_</h1>
+        <p class="bio">Геймер с натяжкой, типчик в подтяжках (и классной шляпе!).
+          Нахожусь на медиамолекулярном уровне.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block st">
+    <p class="cmd"><span class="ps">prkl@link:~$</span> <span class="in">systemctl status stream</span></p>
+    <div class="out">
+      <p><span class="dot" id="dot">●</span> stream.service — Perkelee_ на Twitch</p>
+      <p class="pad">Active: <span id="state">смотри на twitch.tv/perkelee_</span></p>
+    </div>
+  </section>
+
+  <section class="block ln">
+    <p class="cmd"><span class="ps">prkl@link:~$</span> <span class="in">ls ~/links</span></p>
+    <!-- ======== ССЫЛКИ ========
+         Меняй адрес в href="..." и подпись в class="url". Ненужную строку <li>…</li> удали целиком,
+         новую — скопируй с соседней. data-cmd — слова, которыми ссылку можно открыть из терминала
+         (последнее — номер). Номер в [ ] поменяй вместе с ним. -->
+    <ul class="out links">
+      <li><a href="https://www.twitch.tv/perkelee_" data-cmd="twitch твич 1" target="_blank" rel="noopener">
+        <span class="k">[1]</span> <span class="n">twitch</span><span class="dots">.......</span> <span class="d">стримы</span>
+        <span class="badge">● В ЭФИРЕ</span><span class="url">twitch.tv/perkelee_</span><span class="go" aria-hidden="true">→</span></a></li>
+      <li><a href="https://t.me/perkeleoff" data-cmd="telegram tg тг телеграм 2" target="_blank" rel="noopener">
+        <span class="k">[2]</span> <span class="n">telegram</span><span class="dots">.......</span> <span class="d">анонсы и мемы</span>
+        <span class="url">t.me/perkeleoff</span><span class="go" aria-hidden="true">→</span></a></li>
+      <li><a href="https://www.donationalerts.com/r/perkelee_" data-cmd="donate донат da 3" target="_blank" rel="noopener">
+        <span class="k">[3]</span> <span class="n">donate</span><span class="dots">.......</span> <span class="d">поддержать стрим</span>
+        <span class="url">donationalerts.com/r/perkelee_</span><span class="go" aria-hidden="true">→</span></a></li>
+      <li><a href="https://www.youtube.com/@perkelee" data-cmd="youtube yt ютуб 4" target="_blank" rel="noopener">
+        <span class="k">[4]</span> <span class="n">youtube</span><span class="dots">.......</span> <span class="d">видео</span>
+        <span class="url">youtube.com/@perkelee</span><span class="go" aria-hidden="true">→</span></a></li>
+    </ul>
+    <button class="share" id="share" type="button"><span class="k">[■]</span> поделиться prkl.link</button>
+  </section>
+
+  <section class="block term" id="term">
+    <div id="log" class="out log" aria-live="polite"></div>
+    <label class="cmd input">
+      <span class="ps">prkl@link:~$</span>
+      <input id="cli" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go"
+             aria-label="Команда. help — список команд">
+      <span class="cur" aria-hidden="true"></span>
+    </label>
+    <div class="chips" id="chips" aria-label="Быстрые команды">
+      <button type="button" data-run="help">help</button>
+      <button type="button" data-run="whoami">whoami</button>
+      <button type="button" data-run="status">status</button>
+      <button type="button" data-run="radio">radio</button>
+      <button type="button" data-run="sudo">sudo</button>
+      <button type="button" data-run="clear">clear</button>
+      <button type="button" class="kbd" id="kbd">набрать свою_</button>
+    </div>
+    <p class="hint">набери <b>1</b>–<b>4</b> или <b>help</b> · или просто нажми на ссылку</p>
+  </section>
+
+  <footer class="foot">© PRKL Inc. · prkl.link</footer>
+</main>
+</div>
+<script src="site.js"></script>
+</body>
+</html>

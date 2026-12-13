@@ -1,0 +1,218 @@
+/* prkl.link — CRT-терминал PRKL */
+@font-face {
+  font-family: 'PRKL VGA';
+  /* шрифт встроен прямо сюда, чтобы сайт выглядел правильно и при открытии файла с компьютера */
+  src: url(data:font/woff2;base64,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) format('woff2');
+  font-display: block;
+}
+
+:root {
+  --g: #33ff33;
+  --g2: #00ff00;
+  --dim: rgba(51, 255, 51, .55);
+  --faint: rgba(51, 255, 51, .22);
+  --fs: 16px;
+}
+@media (min-width: 640px)  { :root { --fs: 20px; } }
+@media (min-width: 1100px) { :root { --fs: 24px; } }
+
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #000; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  min-height: 100vh; min-height: 100svh;
+  color: var(--g);
+  font: var(--fs)/1.5 'PRKL VGA', 'Courier New', monospace;
+  text-shadow: 0 0 1px var(--g2), 0 0 6px rgba(0, 255, 0, .5), 0 0 16px rgba(0, 255, 0, .2);
+}
+::selection { background: var(--g); color: #000; text-shadow: none; }
+
+/* ---------- экран ---------- */
+.crt { min-height: 100vh; display: flex; padding: clamp(0px, 2.2vw, 32px); }
+.screen {
+  position: relative;
+  flex: 1;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: clamp(16px, 4vw, 56px) clamp(16px, 5vw, 72px) clamp(24px, 4vw, 48px);
+  border-radius: clamp(0px, 3vw, 36px);
+  background: radial-gradient(ellipse 120% 90% at 50% 40%, #052008 0%, #021006 55%, #000 100%);
+  box-shadow: inset 0 0 0 2px rgba(51, 255, 51, .07), inset 0 0 100px rgba(0, 0, 0, .95), 0 0 70px rgba(0, 255, 0, .06);
+  overflow: hidden;
+  animation: flicker 5s steps(1) infinite;
+}
+/* строки развёртки */
+.screen::before {
+  content: '';
+  position: absolute; inset: 0; z-index: 5;
+  pointer-events: none;
+  background: repeating-linear-gradient(to bottom, rgba(0, 0, 0, 0) 0, rgba(0, 0, 0, 0) 2px, rgba(0, 0, 0, .3) 2px, rgba(0, 0, 0, .3) 3px);
+}
+/* бегущая светлая полоса и затемнение краёв */
+.screen::after {
+  content: '';
+  position: absolute; inset: 0; z-index: 6;
+  pointer-events: none;
+  background:
+    linear-gradient(to bottom, transparent 0%, transparent 46%, rgba(140, 255, 140, .045) 49%, rgba(140, 255, 140, .07) 50%, transparent 54%, transparent 100%) 0 0 / 100% 300% no-repeat,
+    radial-gradient(ellipse at center, transparent 58%, rgba(0, 0, 0, .55) 100%);
+  animation: roll 8s linear infinite;
+}
+@keyframes roll { from { background-position: 0 0%, 0 0; } to { background-position: 0 100%, 0 0; } }
+@keyframes flicker { 0% { opacity: 1; } 47% { opacity: .985; } 48% { opacity: 1; } 91% { opacity: .99; } 92% { opacity: 1; } }
+
+/* ---------- текст ---------- */
+p { margin: 0; }
+.bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 2ch; color: var(--dim); }
+.scope { display: block; width: 100%; height: 4em; margin: .6em 0 1.2em; }
+.block { margin: 0 0 1.4em; }
+.ps { color: var(--dim); }
+.out { margin: .35em 0 0; }
+.pad { padding-left: 3ch; }
+
+.who { display: flex; align-items: center; gap: 1.1em; }
+.logo { flex: none; height: 5em; width: auto; filter: drop-shadow(0 0 6px rgba(0, 255, 0, .55)); }
+.name { margin: 0; font-size: 3em; font-weight: normal; line-height: 1.1; }
+.bio { margin-top: .35em; max-width: 44ch; }
+
+.dot { color: var(--dim); }
+body.live .dot { color: #ff4040; text-shadow: 0 0 6px rgba(255, 40, 40, .8); animation: blink 1s steps(1) infinite; }
+body.live #state { color: #fff; text-shadow: 0 0 6px rgba(0, 255, 0, .9); }
+.badge { display: none; margin-left: 1ch; color: #000; background: #ff4040; text-shadow: none; padding: 0 .4ch; }
+body.live .badge { display: inline; }
+
+/* ---------- ссылки ---------- */
+.links { list-style: none; padding: 0; }
+.links li { margin: .15em 0; }
+.links a, .links .off {
+  display: inline-block;
+  margin-left: -.4ch; padding: 0 .4ch;
+  color: inherit; text-decoration: none;
+}
+.links a { -webkit-tap-highlight-color: transparent; }
+.links a:focus-visible, .links a:active, .links a.hit {
+  background: var(--g); color: #000; text-shadow: none; outline: none;
+}
+.links a:focus-visible *, .links a:active *, .links a.hit * { color: #000; }
+@media (hover: hover) {
+  .links a:hover { background: var(--g); color: #000; text-shadow: none; }
+  .links a:hover * { color: #000; }
+}
+.n { display: inline-block; min-width: 9ch; }
+.go, .share, .chips { display: none; }
+.dots, .url { color: var(--faint); }
+.url { margin-left: 1.5ch; }
+.off { opacity: .5; }
+@media (max-width: 760px) { .url { display: none; } }
+
+/* ---------- терминал ---------- */
+.log p { white-space: pre-wrap; }
+.log .echo .ps { color: var(--dim); }
+.input { display: flex; align-items: center; gap: 1ch; cursor: text; }
+#cli {
+  width: 1ch; max-width: 100%;
+  padding: 0; border: 0; outline: 0;
+  background: transparent;
+  color: var(--g); font: inherit; text-shadow: inherit;
+  caret-color: transparent;
+}
+.cur { width: 1ch; height: 1.05em; margin-left: -1ch; background: var(--g); box-shadow: 0 0 8px rgba(0, 255, 0, .6); animation: blink 1.06s steps(1) infinite; }
+.hint { margin-top: .5em; color: var(--dim); }
+.hint b { color: var(--g); font-weight: normal; }
+.foot { margin-top: 2em; color: var(--dim); }
+
+@keyframes blink { 50% { opacity: 0; } }
+
+/* печать при загрузке (только когда работает JS) */
+.block.pending { display: none; }
+.block.typing .out, .block.typing .hint, .block.typing .input, .block.typing .share { display: none; }
+
+/* ================= ТЕЛЕФОН =================
+   узкий экран или телефон боком: экран во всю ширину, ссылки — большими кнопками,
+   эффекты привязаны к окну, а не ко всей длинной странице */
+@media (max-width: 700px), (pointer: coarse) and (max-height: 520px) {
+  .crt { padding: 0; min-height: 100vh; min-height: 100svh; }
+  .crt::before {            /* свечение экрана — стоит на месте при прокрутке */
+    content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background: radial-gradient(ellipse 140% 80% at 50% 35%, #052008 0%, #021006 55%, #000 100%);
+  }
+  .crt::after {             /* бегущая светлая полоса — двигается без перерисовки страницы */
+    content: ''; position: fixed; left: 0; right: 0; top: 0; height: 22vh; z-index: 7; pointer-events: none;
+    background: linear-gradient(to bottom, transparent, rgba(140, 255, 140, .055) 50%, transparent);
+    transform: translateY(-25vh); will-change: transform;
+    animation: roll-m 7s linear infinite;
+  }
+  .screen {
+    max-width: none; border-radius: 0; box-shadow: none; background: none;
+    padding: max(14px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right))
+             max(26px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  }
+  .screen::before { position: fixed; }
+  .screen::after {
+    position: fixed; animation: none;
+    background: radial-gradient(ellipse at center, transparent 55%, rgba(0, 0, 0, .6) 100%);
+  }
+  .screen { display: flex; flex-direction: column; }   /* на телефоне ссылки сразу под ником, статус — под ними */
+  .st { order: 2; } .term { order: 3; } .foot { order: 4; }
+  .scope { height: 3.2em; margin: .4em 0 1em; }
+
+  .who { gap: .9em; }
+  .logo { height: 4.4em; }
+  .name { font-size: 2.6em; }
+
+  /* ссылки — кнопки */
+  .dots, .url { display: none; }
+  .links { display: grid; gap: 10px; margin-top: .75em; }
+  .links li { margin: 0; }
+  .links a {
+    display: grid; grid-template-columns: auto 1fr auto; grid-template-areas: "k n go" "k d go";
+    align-items: center; column-gap: 1.3ch;
+    width: 100%; min-height: 64px; margin: 0; padding: 10px 14px;
+    border: 1px solid rgba(51, 255, 51, .38); border-radius: 6px;
+    background: rgba(51, 255, 51, .045);
+    box-shadow: inset 0 0 22px rgba(0, 255, 0, .07), 0 0 12px rgba(0, 255, 0, .08);
+  }
+  .links .k { grid-area: k; color: var(--dim); }
+  .links .n { grid-area: n; min-width: 0; font-size: 1.5em; line-height: 1.15; }
+  .links .d { grid-area: d; color: var(--dim); }
+  .links .go { display: block; grid-area: go; font-size: 1.4em; }
+  .links .badge { grid-area: n; justify-self: end; margin: 0; }
+  body.live .links a:has(.badge) { border-color: #ff4040; box-shadow: inset 0 0 22px rgba(255, 40, 40, .12), 0 0 14px rgba(255, 40, 40, .25); }
+
+  .share {
+    display: flex; align-items: center; justify-content: center; gap: 1ch;
+    width: 100%; min-height: 50px; margin-top: 10px; padding: 10px 14px;
+    font: inherit; color: var(--dim); text-shadow: inherit;
+    background: transparent; border: 1px dashed rgba(51, 255, 51, .32); border-radius: 6px;
+    -webkit-tap-highlight-color: transparent; cursor: pointer;
+  }
+  .share .k { color: inherit; }
+  .share:active, .share.ok { color: var(--g); border-color: var(--g); }
+  .share:active { background: var(--g); color: #000; text-shadow: none; }
+
+  .foot { margin-top: 1.6em; }
+}
+@keyframes roll-m { to { transform: translateY(105vh); } }
+
+/* ================= СЕНСОРНЫЙ ЭКРАН: команды кнопками =================
+   клавиатура выезжает, только если нажать «набрать свою_» */
+@media (pointer: coarse) {
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: .7em; }
+  .chips button {
+    min-height: 44px; padding: 8px 12px;
+    font: inherit; color: var(--g); text-shadow: inherit;
+    background: rgba(51, 255, 51, .05); border: 1px solid rgba(51, 255, 51, .35); border-radius: 6px;
+    -webkit-tap-highlight-color: transparent; cursor: pointer;
+  }
+  .chips button:active { background: var(--g); color: #000; text-shadow: none; }
+  .chips .kbd { color: var(--dim); border-style: dashed; }
+  .term .hint { display: none; }
+  .term:not(.kb-on) #cli { display: none; }
+  .term:not(.kb-on) .cur { margin-left: 0; }
+  .term.kb-on .kbd { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .screen, .screen::after, .crt::after, .cur, body.live .dot { animation: none; }
+  .crt::after { display: none; }
+}
